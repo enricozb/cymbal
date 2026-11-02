@@ -15,3 +15,9 @@ def fibonacci [n: int] -> int {
     (fibonacci ($n - 1)) + (fibonacci ($n - 2))
   }
 }
+
+alias ll = ls -l
+
+export alias la = ls -a
+
+alias "git st" = git status

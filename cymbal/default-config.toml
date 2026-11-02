@@ -44,6 +44,10 @@ module = '(provide_module name: _ @symbol)'
 mode = '(declare_user_mode name: _ @symbol)'
 
 [nu]
+alias = [
+  '(decl_alias unquoted_name: _ @symbol)',
+  '(decl_alias quoted_name: (val_string (string_content) @symbol))',
+]
 function = [
   '(decl_def unquoted_name: _ @symbol)',
   '(decl_def quoted_name: (val_string (string_content) @symbol))',
