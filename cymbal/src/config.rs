@@ -234,6 +234,8 @@ pub enum Language {
   Nu,
   #[assoc(to_str = "typ ", color = BLUE, from_extension = "typ")]
   Typst,
+  #[assoc(to_str = "md  ", color = CYAN, from_extension = "md" | "markdown")]
+  Markdown,
 }
 
 languages_impl!(Language);

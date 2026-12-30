@@ -282,3 +282,10 @@ macro = '(macroexp_statement name: (identifier) @symbol body: (macroexp_body (re
 
 [typst]
 function = '(let_binding name: (identifier) @symbol parameters: (parameters))'
+
+[markdown]
+heading = [
+  { leading = '{level} ', query = '(atx_heading . _ @level heading_content: (inline) @symbol)' },
+  { leading = '# ', query = '(setext_heading heading_content: (paragraph (inline) @symbol) (setext_h1_underline))' },
+  { leading = '## ', query = '(setext_heading heading_content: (paragraph (inline) @symbol) (setext_h2_underline))' },
+]

@@ -50,6 +50,10 @@
       url = "github:tree-sitter-grammars/tree-sitter-lua";
       flake = false;
     };
+    tree-sitter-markdown = {
+      url = "github:tree-sitter-grammars/tree-sitter-markdown";
+      flake = false;
+    };
     tree-sitter-nu = {
       url = "github:nushell/tree-sitter-nu";
       flake = false;
@@ -107,6 +111,7 @@
       tree-sitter-json,
       tree-sitter-kak,
       tree-sitter-lua,
+      tree-sitter-markdown,
       tree-sitter-nu,
       tree-sitter-ocaml,
       tree-sitter-odin,
@@ -155,6 +160,10 @@
           json.src = tree-sitter-json;
           kak.src = tree-sitter-kak;
           lua.src = tree-sitter-lua;
+          markdown = {
+            src = tree-sitter-markdown;
+            filter = [ "markdown" ];
+          };
           nu.src = tree-sitter-nu;
           ocaml = {
             src = tree-sitter-ocaml;

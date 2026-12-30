@@ -87,6 +87,7 @@
         "tree-sitter-json": "tree-sitter-json",
         "tree-sitter-kak": "tree-sitter-kak",
         "tree-sitter-lua": "tree-sitter-lua",
+        "tree-sitter-markdown": "tree-sitter-markdown",
         "tree-sitter-nu": "tree-sitter-nu",
         "tree-sitter-ocaml": "tree-sitter-ocaml",
         "tree-sitter-odin": "tree-sitter-odin",
@@ -288,6 +289,22 @@
       "original": {
         "owner": "tree-sitter-grammars",
         "repo": "tree-sitter-lua",
+        "type": "github"
+      }
+    },
+    "tree-sitter-markdown": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798469515,
+        "narHash": "sha256-2C++8HoaGSNH0WFEPrdBG6wB1VlEC0I54Pyu4ghM608=",
+        "owner": "tree-sitter-grammars",
+        "repo": "tree-sitter-markdown",
+        "rev": "a17750cc77a990ed1995a148dc1fc32acc6929eb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tree-sitter-grammars",
+        "repo": "tree-sitter-markdown",
         "type": "github"
       }
     },

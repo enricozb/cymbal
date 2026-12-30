@@ -1,0 +1,15 @@
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 1 3 #  Heading 1 
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 5 4 ##  Heading 2 
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 7 5 ###  Heading 3 
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 9 6 ####  Heading 4 
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 11 7 #####  Heading 5 
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 13 8 ######  Heading 6 
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 19 4 ##  Closed heading ## 
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 21 4 ##  Heading with `code`, *emphasis*, and a [link](https://example.com) 
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 25 6   ##  Indented heading 
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 27 6 ##  Quoted heading 
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 29 6 ##  List heading 
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 48 4 ##  Duplicate 
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 50 4 ##  Duplicate 
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 42 1 #  Setext heading 1 
+[36mmd  [0m [36mheading[0m tests/languages/markdown.md 45 1 ##  Setext heading 2 

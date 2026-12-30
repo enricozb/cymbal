@@ -91,6 +91,9 @@ pub enum Kind {
   Mode,
   #[assoc(to_str = "hook   ", color = GREEN)]
   Hook,
+
+  #[assoc(to_str = "heading", color = CYAN)]
+  Heading,
 }
 
 impl Kind {
